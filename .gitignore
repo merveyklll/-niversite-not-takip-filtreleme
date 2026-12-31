@@ -1,0 +1,19 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+
+## VS Code
+.vscode/
+
+## Rider / JetBrains
+.idea/
+
+## OS generated
+.DS_Store
+Thumbs.db
